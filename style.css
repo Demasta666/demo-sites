@@ -133,3 +133,20 @@ h2{font-family:var(--head);font-weight:700;font-size:clamp(26px,7vw,40px);line-h
 @media (min-width:720px){
   .hero-deco{right:4%;top:50%;transform:translateY(-50%);width:420px;height:420px;opacity:.18}
 }
+
+/* Без фото v2: рисунок машины на первом экране и полоса цифр из карточки 2ГИС */
+.hero-art{display:block;width:min(300px,82%);margin:-14px 0 14px auto;color:var(--acc)}
+.stats{background:#14171c;padding:4px 0 30px;position:relative;margin-top:-1px}
+.stats ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);border-radius:14px;overflow:hidden}
+.stats li{background:#1b1f25;padding:16px 14px;display:flex;flex-direction:column;gap:2px}
+.stats b{font-family:var(--head);font-size:34px;line-height:1;color:var(--acc);font-weight:700}
+.stats span{font-size:13px;color:#aeb4be}
+.stats li:last-child:nth-child(odd){grid-column:span 2}
+@media (min-width:720px){
+  .hero.no-photo .wrap>*:not(.hero-art){max-width:56%}
+  .hero-art{position:absolute;right:4%;top:50%;transform:translateY(-50%);width:min(440px,40%);margin:0}
+  .stats{padding:0 0 48px}
+  .stats ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:1fr}
+  .stats li:last-child:nth-child(odd){grid-column:auto}
+  .stats b{font-size:46px}.stats li{padding:22px 20px}
+}
