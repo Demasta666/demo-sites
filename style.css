@@ -28,7 +28,7 @@ img{display:block;max-width:100%}
 .tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.25)}
 .tag.acc{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
 .tag.star{color:var(--acc)}
-h1{font-family:var(--head);font-weight:700;text-transform:uppercase;font-size:clamp(40px,12vw,84px);line-height:.98;letter-spacing:.01em;word-break:break-word}
+h1{font-family:var(--head);font-weight:700;font-size:clamp(40px,12vw,84px);line-height:.98;letter-spacing:.01em;word-break:break-word}
 .lead{margin-top:14px;font-size:16px;color:#d6d9df;max-width:560px}
 .hero-contact{margin-top:20px}
 .hero-phone{font-family:var(--head);font-size:24px;font-weight:500;text-decoration:none;letter-spacing:.02em}
