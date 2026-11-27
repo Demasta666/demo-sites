@@ -22,7 +22,7 @@ img{display:block;max-width:100%}
 
 /* Первый экран */
 .hero{position:relative;padding:40px 0 32px;background:var(--bg2);overflow:hidden}
-.hero.has-photo{background:linear-gradient(180deg,rgba(10,11,13,.35) 0%,rgba(10,11,13,.75) 55%,var(--bg) 100%),var(--hero) center/cover no-repeat;padding-top:64px}
+.hero.has-photo{background:linear-gradient(180deg,rgba(10,11,13,.35) 0%,rgba(10,11,13,.8) 60%,var(--bg) 94%,var(--bg) 100%),var(--hero) center 40%/cover no-repeat;padding-top:64px}
 .hero.no-photo{background-color:var(--bg2);background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 14px)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
 .tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.25)}
@@ -35,9 +35,10 @@ h1{font-family:var(--head);font-weight:700;font-size:clamp(40px,12vw,84px);line-
 .hero-addr{font-size:13px;color:var(--muted);margin-top:2px}
 
 /* Галерея */
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 0 0}
+.photos{padding:12px 0 40px;position:relative;margin-top:-2px;background:var(--bg)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .gallery img:first-child:nth-last-child(odd){grid-column:span 2;aspect-ratio:16/9}
-.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--card)}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;border-radius:12px;background:var(--card)}
 
 /* Секции */
 .sec{padding:44px 0;border-top:1px solid var(--line)}
@@ -95,6 +96,7 @@ h2{font-family:var(--head);font-weight:700;font-size:clamp(26px,7vw,40px);line-h
   .sticky{display:none}
   .hero{padding:80px 0 56px}
   .hero.has-photo{padding-top:120px}
+  .photos{padding:8px 0 64px}
   .gallery{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
   .gallery img:first-child:nth-last-child(odd){grid-column:auto;aspect-ratio:4/3}
   .cards{grid-template-columns:repeat(4,1fr);gap:10px}
@@ -119,3 +121,15 @@ h2{font-family:var(--head);font-weight:700;font-size:clamp(26px,7vw,40px);line-h
 .nophoto .sec .btn-ghost{color:#15171b;border-color:#c9ced6;background:#fff}
 .nophoto .foot{background:#14171c}
 .nophoto .map{background:#dde1e6}
+
+/* Сайты без фото: эмблема на первом экране, иконки у услуг (на всех сайтах) */
+.hero .wrap{position:relative;z-index:1}
+.hero-deco{position:absolute;right:-70px;top:40px;width:260px;height:260px;color:var(--acc);opacity:.14;pointer-events:none}
+.card.s{flex-direction:row;align-items:center;justify-content:flex-start;gap:10px}
+.ico{flex:none;width:34px;height:34px;border-radius:50%;background:var(--acc);color:var(--acc-ink);display:inline-flex;align-items:center;justify-content:center}
+.ico svg{width:16px;height:16px}
+.card.s span:last-child{min-width:0;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+@media (max-width:719px){.ico{width:30px;height:30px}.card.s{flex-direction:column;align-items:flex-start;gap:8px}}
+@media (min-width:720px){
+  .hero-deco{right:4%;top:50%;transform:translateY(-50%);width:420px;height:420px;opacity:.18}
+}
