@@ -5,39 +5,346 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Академия — автосервис на Литовской, Курск</title>
-<meta name="description" content="Автосервис в Курске: ходовая, двигатели, АКПП, топливная система, кондиционеры, компьютерная диагностика. Отзывы, график и телефон сервиса Академия.">
+<meta name="description" content="Автосервис «Академия» в Курске: ходовая и пневмоподвеска, бензиновые и дизельные двигатели, АКПП, топливная система, кондиционеры, компьютерная диагностика. Рейтинг 4.9 в 2ГИС.">
+<meta name="theme-color" content="#0c0f14">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#0c0f14; --bg2:#12161d; --card:#171c24; --line:#252c37;
+  --text:#eef1f5; --muted:#9aa4b2; --acc:#f2b33d; --acc2:#ffcf6e;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden;padding-bottom:76px}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.num{font-family:Oswald,Impact,sans-serif;font-weight:600;letter-spacing:.01em;line-height:1.08;text-transform:uppercase}
+h2{font-size:clamp(30px,8vw,52px)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.eyebrow:before{content:"";width:26px;height:2px;background:var(--acc)}
+.sub{color:var(--muted);max-width:560px;margin-top:12px}
+section{padding:72px 0}
+
+/* demo bar */
+.demo-bar{background:var(--acc);color:#1a1300;font-size:13px;font-weight:700;text-align:center;padding:8px 14px;line-height:1.35}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(12,15,20,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Oswald,sans-serif;font-size:21px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.logo i{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--acc);color:#1a1300;font-style:normal;font-size:20px}
+.nav{display:none}
+.top .call{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.top .call svg{width:16px;height:16px;color:var(--acc)}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 96px);display:flex;align-items:flex-end;padding:0 0 40px;isolation:isolate;overflow:hidden}
+.hero-img{position:absolute;inset:0;z-index:-2;background:url(boks.jpg) center 35%/cover no-repeat;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,15,20,.25) 0%,rgba(12,15,20,.55) 40%,var(--bg) 92%)}
+.hero .wrap{padding-top:120px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:rgba(12,15,20,.6);border:1px solid rgba(255,255,255,.14);font-size:13px;font-weight:600;backdrop-filter:blur(6px)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2)}
+.pill .dot.off{background:#f87171;box-shadow:0 0 0 4px rgba(248,113,113,.2)}
+.hero h1{font-size:clamp(46px,14vw,104px);margin:18px 0 6px}
+.hero h1 span{color:var(--acc)}
+.hero .lead{font-size:17px;color:#d5dae2;max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:14px;font-weight:700;font-size:16px;transition:transform .2s,background .2s}
+.btn svg{width:20px;height:20px}
+.btn-acc{background:var(--acc);color:#1a1300;flex:1 1 200px}
+.btn-acc:hover{background:var(--acc2);transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.22);background:rgba(12,15,20,.45);flex:1 1 160px}
+.btn-ghost:hover{border-color:var(--acc)}
+.rate{display:flex;align-items:center;gap:14px;margin-top:26px}
+.rate .num{font-size:44px;color:var(--acc)}
+.stars{display:flex;gap:2px;color:var(--acc)}
+.stars svg{width:16px;height:16px}
+.rate small{display:block;color:var(--muted);font-size:13px}
+
+/* stats */
+.stats{padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.stats ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.stats li{padding:22px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats li:nth-child(2n){border-right:0}
+.stats .num{font-size:38px;color:var(--text)}
+.stats .num em{font-style:normal;color:var(--acc)}
+.stats span{display:block;color:var(--muted);font-size:13px;line-height:1.35;margin-top:4px}
+
+/* services */
+.grid{display:grid;gap:14px;margin-top:34px}
+.svc{position:relative;padding:24px 22px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:border-color .25s,transform .25s}
+.svc:hover{border-color:rgba(242,179,61,.55);transform:translateY(-3px)}
+.svc:after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(242,179,61,.16),transparent 70%)}
+.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(242,179,61,.1);color:var(--acc);margin-bottom:16px}
+.ico svg{width:28px;height:28px}
+.svc h3{font-size:22px;margin-bottom:10px}
+.svc ul{list-style:none}
+.svc li{position:relative;padding-left:18px;color:#c9d0da;font-size:15px;margin:5px 0}
+.svc li:before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;border-radius:2px;background:var(--acc)}
+
+/* photo + why */
+.why{background:var(--bg2)}
+.why-grid{display:grid;gap:30px}
+.photo{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.photo img{width:100%;height:100%;aspect-ratio:4/3.4;object-fit:cover}
+.photo figcaption{position:absolute;left:12px;bottom:12px;right:12px;padding:10px 14px;border-radius:12px;background:rgba(12,15,20,.78);backdrop-filter:blur(6px);font-size:13px;color:#d5dae2}
+.steps{list-style:none;counter-reset:s;display:grid;gap:12px;margin-top:26px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.steps li:before{content:"0" counter(s);font-family:Oswald,sans-serif;font-size:26px;font-weight:600;color:var(--acc);line-height:1.1}
+.steps b{display:block;font-size:16px;margin-bottom:2px}
+.steps span{color:var(--muted);font-size:14.5px}
+.note{margin-top:14px;color:var(--muted);font-size:13px}
+
+/* brands marquee */
+.brands{padding:46px 0;overflow:hidden}
+.brands p{text-align:center;color:var(--muted);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px}
+.track{display:flex;width:max-content;animation:run 60s linear infinite}
+.track span{font-family:Oswald,sans-serif;font-size:26px;font-weight:500;text-transform:uppercase;color:#5d6775;padding:0 22px;white-space:nowrap}
+.track span:nth-child(3n+1){color:#c9d0da}
+@keyframes run{to{transform:translateX(-50%)}}
+
+/* reviews */
+.revs{display:grid;gap:14px;margin-top:34px}
+.rev{padding:24px 22px;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.rev svg{width:30px;height:30px;color:var(--acc);margin-bottom:12px;opacity:.9}
+.rev p{font-size:16.5px;color:#dfe4ea}
+
+/* pay */
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.perk{display:flex;gap:12px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);font-weight:600;font-size:14.5px;line-height:1.3}
+.perk svg{flex:none;width:24px;height:24px;color:var(--acc)}
+
+/* contacts */
+.contact{background:linear-gradient(160deg,#1b2029,#0c0f14 60%);border-top:1px solid var(--line)}
+.c-grid{display:grid;gap:16px;margin-top:30px}
+.c-card{padding:24px 22px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.c-card h3{font-size:15px;letter-spacing:.12em;color:var(--muted);margin-bottom:10px}
+.c-card .big{font-size:22px;font-weight:700;line-height:1.3}
+.c-card .big a:hover{color:var(--acc)}
+.c-card small{display:block;color:var(--muted);margin-top:6px}
+.week{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:6px}
+.week li{text-align:center;padding:10px 0;border-radius:10px;background:var(--bg2);border:1px solid var(--line);font-size:13px;font-weight:700}
+.week li small{display:block;font-weight:500;font-size:10.5px;color:var(--muted);margin-top:2px}
+.week li.off{opacity:.45}
+.week li.today{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;color:var(--acc);font-weight:700}
+.link svg{width:16px;height:16px}
+
+footer{padding:34px 0 40px;color:#6b7482;font-size:13px;border-top:1px solid var(--line)}
+
+/* sticky call (mobile) */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(12,15,20,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.sticky a{flex:1;min-height:50px;font-size:15px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.track,.hero-img{animation:none}}
+
+@media (min-width:720px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .nav{display:flex;gap:28px;font-size:14px;font-weight:600;color:#c9d0da}
+  .nav a:hover{color:var(--acc)}
+  .stats ul{grid-template-columns:repeat(4,1fr)}
+  .stats li{border-bottom:0;padding:30px 26px}
+  .stats li:nth-child(2n){border-right:1px solid var(--line)}
+  .stats li:last-child{border-right:0}
+  .stats .num{font-size:50px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .revs{grid-template-columns:repeat(2,1fr)}
+  .perks{grid-template-columns:repeat(4,1fr)}
+  .c-grid{grid-template-columns:1fr 1fr 1.3fr}
+  section{padding:104px 0}
+}
+@media (min-width:1000px){
+  .hero{align-items:center;min-height:min(820px,calc(100vh - 96px))}
+  .hero:before{background:linear-gradient(90deg,var(--bg) 0%,rgba(12,15,20,.88) 38%,rgba(12,15,20,.2) 75%),linear-gradient(0deg,var(--bg),transparent 30%)}
+  .hero-img{left:30%;background-position:center}
+  .hero .wrap{padding-top:40px}
+  .btn-acc,.btn-ghost{flex:0 0 auto}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .revs{grid-template-columns:repeat(3,1fr)}
+  .why-grid{grid-template-columns:1fr 1.05fr;align-items:center;gap:56px}
+}
+</style>
 </head>
-<body data-theme="forest" class="">
+<body>
 <div class="demo-bar">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
 
-<main>
-<section class="hero has-photo" style="--hero:url(https://i9.photo.2gis.com/photo-gallery/03780044-fd1e-4a00-a643-8b4246de1c5c_656x340.jpg)">
-  
+<header class="top">
   <div class="wrap">
-    <div class="tags"><span class="tag acc">Автосервис</span><span class="tag">Сеймский округ</span><span class="tag star">★ 4.9 · 69 оценок</span></div>
-    <h1>Академия</h1>
-    <p class="lead">Академия — автосервис на Литовской улице в Сеймском округе Курска: ходовая, двигатели, АКПП и диагностика. Работает с понедельника по субботу с 9 до 18, воскресенье выходной.</p>
-    <div class="btns"><a class="btn btn-main" href="tel:+79045265517"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Позвонить</a><a class="btn btn-ghost" href="https://2gis.ru/kursk/firm/70000001030457953" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Маршрут</a></div>
-    <div class="hero-contact"><a class="hero-phone" href="tel:+79045265517">+7 904 526-55-17</a><div class="hero-addr">Литовская улица, 2д/6, 1 этаж; пн-сб 09:00-18:00; вс выходной</div></div>
+    <a class="logo" href="#"><i>А</i>Академия</a>
+    <nav class="nav"><a href="#services">Услуги</a><a href="#why">Подход</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+    <a class="call" href="tel:+79045265517"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+7 904 526-55-17</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-img" role="img" aria-label="Бокс автосервиса: машина на подъёмнике, снятый двигатель"></div>
+  <div class="wrap">
+    <span class="pill"><i class="dot" id="dot"></i><span id="open">Пн–Сб 9:00–18:00</span></span>
+    <h1>Автосервис <span>«Академия»</span></h1>
+    <p class="lead">Ходовая и пневмоподвеска, бензиновые и дизельные двигатели, АКПП и компьютерная диагностика. Курск, Литовская улица, 2д/6.</p>
+    <div class="btns">
+      <a class="btn btn-acc" href="tel:+79045265517"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Записаться по телефону</a>
+      <a class="btn btn-ghost" href="https://t.me/+79045265517" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6 18.8 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.5.5-1 .5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L7 12.9 2.5 11.5c-1-.3-1-1 .2-1.5l17.7-6.8c.8-.3 1.6.2 1.5 1.4z"/></svg>Написать в Telegram</a>
+    </div>
   </div>
 </section>
 
-<section class="sec alt" id="services"><div class="wrap"><div class="label">Услуги</div><h2>Что делаем</h2><p class="sec-lead">Ходовая, двигатели, коробки, топливная система и компьютерная диагностика.</p><ul class="cards"><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></span><span>Ремонт ходовой части автомобиля</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></span><span>Ремонт пневмоподвески</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span><span>Проточка тормозных дисков</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><span>Замена масла</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h3l2-2h6l2 2h3v7h-3l-2 2H9l-2-2H4z"/><path d="M12 5v3"/></svg></span><span>Ремонт бензиновых двигателей</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h3l2-2h6l2 2h3v7h-3l-2 2H9l-2-2H4z"/><path d="M12 5v3"/></svg></span><span>Ремонт дизельных двигателей</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h3l2-2h6l2 2h3v7h-3l-2 2H9l-2-2H4z"/><path d="M12 5v3"/></svg></span><span>Ремонт АКПП</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h3l2-2h6l2 2h3v7h-3l-2 2H9l-2-2H4z"/><path d="M12 5v3"/></svg></span><span>Ремонт выхлопных систем</span></li></ul><details class="more"><summary>Ещё 5 услуг +</summary><ul class="cards"><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h3l2-2h6l2 2h3v7h-3l-2 2H9l-2-2H4z"/><path d="M12 5v3"/></svg></span><span>Ремонт инжекторов</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span>Ремонт стартеров и генераторов</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h3l2-2h6l2 2h3v7h-3l-2 2H9l-2-2H4z"/><path d="M12 5v3"/></svg></span><span>Ремонт дизельной топливной системы</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M3.5 7l17 10M20.5 7l-17 10"/></svg></span><span>Обслуживание автомобильных климатических систем</span></li><li class="card s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M5 11h3l2-3 3 6 2-3h4M8 21h8"/></svg></span><span>Компьютерная диагностика автомобилей</span></li></ul></details></div></section>
-<section class="sec" id="reviews"><div class="wrap"><div class="label">Отзывы</div><h2>Что говорят клиенты</h2><p class="sec-lead">Рейтинг 4.9 по 69 оценкам в 2ГИС. Вот о чём чаще всего пишут.</p><div class="rev"><div class="score"><b>4,9</b><div class="stars">★★★★★</div><a href="https://2gis.ru/kursk/firm/70000001030457953/tab/reviews" target="_blank" rel="noopener">69 оценок в 2ГИС →</a></div><div class="quote">Работают быстро и в согласованные сроки, машину возвращают вовремя.</div><div class="quote">Перед ремонтом объясняют причину поломки и показывают ошибку на сканере.</div><div class="quote">Цену называют заранее, лишнего не навязывают.</div><div class="quote">Мастера грамотные, чаще всего хвалят ремонт ходовой, двигателя, систем охлаждения и топливной системы.</div><div class="quote">Есть запчасти и расходники, можно заказать под задачу.</div></div><p class="note">Пересказ отзывов своими словами. Оригиналы — <a href="https://2gis.ru/kursk/firm/70000001030457953/tab/reviews" target="_blank" rel="noopener">в карточке 2ГИС</a>.</p></div></section>
-<section class="sec" id="contacts"><div class="wrap contacts-grid"><div><div class="label">Как добраться</div><div class="addr">Литовская улица, 2д/6, 1 этаж</div><p class="muted">Сеймский округ</p><div class="kv"><div><div class="k">Телефон</div><a href="tel:+79045265517">+7 904 526-55-17</a></div><div><div class="k">Часы работы</div><ul><li>пн-сб 09:00-18:00</li><li>вс выходной</li></ul></div></div><div class="btns"><a class="btn btn-ghost" href="https://2gis.ru/kursk/firm/70000001030457953" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Построить маршрут</a></div></div><iframe class="map" src="https://yandex.by/map-widget/v1/?text=%D0%9A%D1%83%D1%80%D1%81%D0%BA%2C%20%D0%9B%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%202%D0%B4/6%2C%201%20%D1%8D%D1%82%D0%B0%D0%B6&z=16" loading="lazy" title="Карта: Литовская улица, 2д/6, 1 этаж"></iframe></div></section>
-<section class="cta"><div class="wrap"><h2>Запишитесь на ремонт</h2><p>Позвоните или напишите в Telegram, расскажите, что с машиной. Работаем с понедельника по субботу.</p><a class="btn" href="tel:+79045265517"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>+7 904 526-55-17</a></div></section>
+<section class="stats">
+  <ul class="wrap" style="padding:0">
+    <li><div class="num"><em>4.9</em></div><span>рейтинг в 2ГИС</span></li>
+    <li><div class="num">69</div><span>оценок клиентов</span></li>
+    <li><div class="num">13</div><span>видов работ</span></li>
+    <li><div class="num">6<em>/7</em></div><span>дней в неделю, с 9 до 18</span></li>
+  </ul>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow rv">Услуги</span>
+    <h2 class="rv">Что делаем</h2>
+    <p class="sub rv">От замены масла до ремонта двигателя и коробки. Если не знаете, что сломалось, начнём с компьютерной диагностики.</p>
+    <div class="grid">
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4h12M10 28h12M11 4l10 4-10 4 10 4-10 4 10 4-10 4"/></svg></div>
+        <h3>Ходовая</h3>
+        <ul><li>Ремонт ходовой части</li><li>Ремонт пневмоподвески</li><li>Проточка тормозных дисков</li></ul>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13h3l2-3h8l2 3h3v4h2v-3h2v8h-2v-3h-2v5h-4l-2 2h-8v-2H9v-4H6v3H4v-8h2z"/><path d="M13 6h6M16 6v4"/></svg></div>
+        <h3>Двигатель</h3>
+        <ul><li>Ремонт бензиновых двигателей</li><li>Ремонт дизельных двигателей</li><li>Ремонт инжекторов</li><li>Ремонт дизельной топливной системы</li></ul>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="4"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4M6.8 6.8l2.8 2.8M22.4 22.4l2.8 2.8M6.8 25.2l2.8-2.8M22.4 9.6l2.8-2.8"/><circle cx="16" cy="16" r="9"/></svg></div>
+        <h3>Коробка передач</h3>
+        <ul><li>Ремонт АКПП</li></ul>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="16" rx="2"/><path d="M8 17l4-5 3 3 4-6 5 8M12 26h8"/></svg></div>
+        <h3>Электрика и диагностика</h3>
+        <ul><li>Компьютерная диагностика</li><li>Ремонт стартеров и генераторов</li></ul>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3v26M5 9.5l22 13M5 22.5l22-13M12 5l4 3 4-3M12 27l4-3 4 3"/></svg></div>
+        <h3>Климат и выхлоп</h3>
+        <ul><li>Обслуживание кондиционеров</li><li>Ремонт выхлопных систем</li></ul>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4s-8 9.5-8 15a8 8 0 0 0 16 0c0-5.5-8-15-8-15z"/><path d="M12.5 20a3.5 3.5 0 0 0 3.5 3.5"/></svg></div>
+        <h3>Обслуживание</h3>
+        <ul><li>Замена масла</li><li>Запчасти для иномарок</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap why-grid">
+    <figure class="photo rv">
+      <img src="boks.jpg" alt="Бокс «Академии»: машина на подъёмнике, рядом снятый двигатель на стенде" loading="lazy" width="1400" height="1283">
+      <figcaption>Бокс сервиса. Фото из карточки компании в 2ГИС</figcaption>
+    </figure>
+    <div>
+      <span class="eyebrow rv">Подход</span>
+      <h2 class="rv">Как здесь работают</h2>
+      <p class="sub rv">По отзывам клиентов в 2ГИС.</p>
+      <ol class="steps">
+        <li class="rv"><div><b>Сначала диагностика</b><span>Объясняют причину поломки и показывают ошибку на сканере.</span></div></li>
+        <li class="rv"><div><b>Цена до начала работ</b><span>Стоимость называют заранее, лишнего не навязывают.</span></div></li>
+        <li class="rv"><div><b>Запчасти под задачу</b><span>Есть запчасти и расходники, нужное можно заказать.</span></div></li>
+        <li class="rv"><div><b>Ремонт в срок</b><span>Работают быстро, машину возвращают в согласованное время.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="brands" aria-label="Марки автомобилей">
+  <p>Ремонтируют иномарки и отечественные авто</p>
+  <div class="track" id="track"></div>
+</section>
+
+<section id="reviews" style="padding-top:40px">
+  <div class="wrap">
+    <span class="eyebrow rv">Отзывы</span>
+    <h2 class="rv">Что говорят клиенты</h2>
+    <p class="sub rv">Рейтинг 4.9 по 69 оценкам в 2ГИС. Пересказали, о чём пишут чаще всего.</p>
+    <div class="revs">
+      <div class="rev rv"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 7H6a3 3 0 0 0-3 3v4h5v5h2zM21 7h-4a3 3 0 0 0-3 3v4h5v5h2z"/></svg><p>Мастера грамотные. Чаще всего хвалят ремонт ходовой, двигателя, системы охлаждения и топливной системы.</p></div>
+      <div class="rev rv"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 7H6a3 3 0 0 0-3 3v4h5v5h2zM21 7h-4a3 3 0 0 0-3 3v4h5v5h2z"/></svg><p>Перед ремонтом объясняют, в чём причина поломки, и показывают ошибку на сканере.</p></div>
+      <div class="rev rv"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 7H6a3 3 0 0 0-3 3v4h5v5h2zM21 7h-4a3 3 0 0 0-3 3v4h5v5h2z"/></svg><p>Цену называют заранее и лишнего не навязывают. Машину возвращают в оговорённый срок.</p></div>
+    </div>
+    <div class="perks">
+      <div class="perk rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Оплата картой</div>
+      <div class="perk rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>Наличные</div>
+      <div class="perk rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg>Перевод с карты</div>
+      <div class="perk rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg>Wi‑Fi для клиентов</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contacts">
+  <div class="wrap">
+    <span class="eyebrow rv">Контакты</span>
+    <h2 class="rv">Запишитесь на ремонт</h2>
+    <p class="sub rv">Позвоните или напишите в Telegram, расскажите, что с машиной.</p>
+    <div class="c-grid">
+      <div class="c-card rv">
+        <h3>Телефон</h3>
+        <div class="big"><a href="tel:+79045265517">+7 904 526-55-17</a></div>
+        <a class="link" href="https://t.me/+79045265517" target="_blank" rel="noopener">Написать в Telegram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="c-card rv">
+        <h3>Адрес</h3>
+        <div class="big">Литовская улица, 2д/6</div>
+        <small>1 этаж · Сеймский округ, Курск</small>
+        <a class="link" href="https://2gis.ru/kursk/firm/70000001030457953" target="_blank" rel="noopener">Открыть в 2ГИС <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="c-card rv">
+        <h3>Часы работы</h3>
+        <ul class="week" id="week">
+          <li>Пн<small>9–18</small></li><li>Вт<small>9–18</small></li><li>Ср<small>9–18</small></li><li>Чт<small>9–18</small></li><li>Пт<small>9–18</small></li><li>Сб<small>9–18</small></li><li class="off">Вс<small>вых.</small></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <p>Академия. Данные взяты из открытой карточки в 2ГИС. Демо-концепт, не официальный сайт, удалим по первой просьбе.</p>
-  </div>
+<footer>
+  <div class="wrap">Академия, автосервис в Курске. Данные взяты из открытой карточки в 2ГИС. Демо-концепт, не официальный сайт, удалим по первой просьбе.</div>
 </footer>
 
-<div class="sticky"><a class="btn btn-main" href="tel:+79045265517"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Позвонить +7 904 526-55-17</a></div>
+<div class="sticky">
+  <a class="btn btn-acc" href="tel:+79045265517">Позвонить</a>
+  <a class="btn btn-ghost" href="https://t.me/+79045265517" target="_blank" rel="noopener">Telegram</a>
+</div>
+
+<script>
+(function(){
+  var b="Acura Alfa·Romeo Audi Bentley BMW Brilliance BYD Cadillac Changan Chery Chevrolet Chrysler Citroen Daewoo Dodge Dongfeng Fiat Ford Geely Great·Wall Haval Honda Hyundai Infiniti Isuzu JAC Jaguar Jeep Kia Lada Land·Rover Lexus Lifan Mazda Mercedes-Benz MINI Mitsubishi Nissan Opel Peugeot Porsche Renault Skoda SsangYong Subaru Suzuki Toyota Volkswagen Volvo ГАЗ УАЗ".split(" ");
+  var h=b.map(function(x){return"<span>"+x.replace(/·/g," ")+"</span>"}).join("");
+  document.getElementById("track").innerHTML=h+h;
+  // Курск: UTC+3
+  var n=new Date(Date.now()+(new Date().getTimezoneOffset()+180)*60000), d=(n.getDay()+6)%7, t=n.getHours()+n.getMinutes()/60;
+  var w=document.querySelectorAll("#week li"); if(w[d]) w[d].classList.add("today");
+  var open=d<6&&t>=9&&t<18;
+  document.getElementById("open").textContent=open?"Сейчас открыто · до 18:00":"Сейчас закрыто · Пн–Сб 9:00–18:00";
+  if(!open) document.getElementById("dot").classList.add("off");
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+    document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll(".rv").forEach(function(el){el.classList.add("in")});
+})();
+</script>
 </body>
 </html>
