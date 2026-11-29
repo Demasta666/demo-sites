@@ -55,9 +55,9 @@
     var li=w.querySelectorAll("li"); if(li[d]) li[d].classList.add("today");
     var p=document.getElementById("open"), h=H[d];
     if(p && h!==null){
-      var open=h!==0 && t>=h[0] && t<h[1];
+      var open=h!==0 && t>=h[0] && t<h[1] && !(h.length>3 && t>=h[2] && t<h[3]);
       var f=function(m){return Math.floor(m/60)+":"+("0"+m%60).slice(-2)};
-      p.querySelector("span").textContent=open?"Сейчас открыто · до "+f(h[1]):"Сейчас закрыто";
+      p.querySelector("span").textContent=(h[0]===0&&h[1]===1440)?"Открыто круглосуточно":open?"Сейчас открыто · до "+f(h[1]):"Сейчас закрыто";
       p.classList.add(open?"on":"off"); p.hidden=false;
     }
   }
