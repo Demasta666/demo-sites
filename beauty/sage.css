@@ -1,0 +1,24 @@
+/* sage — природный: арка в рамке, листья, мягкие карточки */
+.l-sage{--r:22px}
+.l-sage .demo-bar{background:var(--acc);color:var(--on)}
+.l-sage .logo i{border-radius:60% 10% 60% 10%}
+.l-sage .h1:after{content:"";display:block;width:84px;height:12px;margin-top:16px;background:radial-gradient(circle,var(--acc) 3px,transparent 3.5px) 0 50%/16px 12px repeat-x;opacity:.7}
+.l-sage .hero{background:linear-gradient(180deg,var(--surface),var(--bg))}
+.l-sage .hero-media,.l-sage .hero-art{border-radius:200px 200px 22px 22px;border:8px solid var(--surface);box-shadow:0 20px 50px rgba(0,0,0,.08);aspect-ratio:5/6}
+.l-sage .hero-media img{aspect-ratio:5/6;height:100%}
+.l-sage .hero-art{background:color-mix(in srgb,var(--acc) 10%,var(--surface))}
+.l-sage .hero-art .a1{border-radius:60% 0;opacity:.14}
+.l-sage .hero-art .a2{border-radius:0 60%;opacity:.18}
+.l-sage .eyebrow{text-transform:none;letter-spacing:.02em;font:italic 500 18px var(--fh),serif}
+.l-sage .svc li{border:0}
+.l-sage .si{border-radius:60% 10% 60% 10%;background:color-mix(in srgb,var(--acc) 18%,transparent)}
+.l-sage .sx{display:none}
+.l-sage .s-about,.l-sage .s-reviews{background:color-mix(in srgb,var(--acc) 9%,var(--bg))}
+.l-sage .pgroup{border:0}
+.l-sage .pgroup h3{display:flex;align-items:center;gap:10px}
+.l-sage .pgroup h3:before{content:"";flex:none;width:14px;height:14px;border-radius:60% 0;background:var(--acc)}
+.l-sage .plist li{border-bottom-style:solid}
+.l-sage .rev{border:0;font:italic 500 18px/1.5 var(--fh),serif}
+.l-sage .c-card{border:0}
+.l-sage .perk{background:var(--surface);border:0}
+@media (min-width:1000px){.l-sage .hero-in{grid-template-columns:1.1fr .9fr}}

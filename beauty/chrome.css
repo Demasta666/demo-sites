@@ -1,0 +1,22 @@
+/* chrome — глянец и хром: металлическая рамка, капсулы, градиентный заголовок */
+.l-chrome{--r:30px}
+.l-chrome .demo-bar{background:linear-gradient(90deg,#c9ccd4,#f4f5f8,#b8bcc6,#eef0f4);color:#15171c}
+.l-chrome .logo{font-weight:700;letter-spacing:-.02em}
+.l-chrome .logo i{background:linear-gradient(135deg,#fff,#c9ccd4 45%,#8d929e 55%,#f1f2f5);color:#15171c}
+.l-chrome h2{font-weight:300;letter-spacing:-.03em}
+.l-chrome .h1{font-weight:700;letter-spacing:-.03em;background:linear-gradient(100deg,var(--ink) 30%,var(--acc) 60%,var(--ink) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.l-chrome .hero-text{display:flex;flex-direction:column;align-items:flex-start}
+.l-chrome .kicker{padding:8px 16px;border-radius:999px;background:linear-gradient(135deg,#fff,#e3e5ea);box-shadow:inset 0 1px 0 #fff,0 4px 14px rgba(0,0,0,.06);color:var(--ink);letter-spacing:.12em}
+.l-chrome .btns{align-self:stretch}
+.l-chrome .btn-acc{background:linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc) 70%,#000));color:#fff;box-shadow:0 10px 26px color-mix(in srgb,var(--acc) 35%,transparent)}
+.l-chrome .btn-ghost{background:linear-gradient(135deg,#fff,#e9ebef);border:0;box-shadow:inset 0 1px 0 #fff,0 4px 14px rgba(0,0,0,.07)}
+.l-chrome .hero-media,.l-chrome .hero-art{border-radius:40px;padding:8px;background:linear-gradient(135deg,#fff,#c9ccd4 40%,#f4f5f8 60%,#aeb3bd)}
+.l-chrome .hero-media img{border-radius:32px}
+.l-chrome .hero-art .a1{opacity:.25;filter:blur(30px)}
+.l-chrome .hero-art .a2{opacity:.35;filter:blur(24px)}
+.l-chrome .svc li,.l-chrome .pgroup,.l-chrome .rev,.l-chrome .c-card{background:linear-gradient(160deg,#fff,var(--bg));border:0;box-shadow:inset 0 1px 0 #fff,0 8px 26px rgba(0,0,0,.06)}
+.l-chrome .svc li{border-radius:999px;padding:12px 22px 12px 12px}
+.l-chrome .si{background:linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc) 70%,#000));color:#fff}
+.l-chrome .plist b{color:var(--acc)}
+.l-chrome .c-book{background:linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc) 70%,#000))}
+.l-chrome .perk{background:#fff;border:0;box-shadow:0 3px 10px rgba(0,0,0,.05)}

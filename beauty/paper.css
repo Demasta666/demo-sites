@@ -1,0 +1,38 @@
+/* paper — ретро-печать: двойные рамки, штампы, бумага */
+.l-paper{--r:0px;--rb:0px}
+.l-paper{background-image:radial-gradient(color-mix(in srgb,var(--ink) 7%,transparent) 1px,transparent 1px);background-size:4px 4px}
+.l-paper .demo-bar{background:var(--acc);color:var(--on);border-bottom:3px double var(--ink)}
+.l-paper .top{border-bottom:3px double var(--ink);background:var(--bg)}
+.l-paper .logo{font-weight:700;font-size:22px}
+.l-paper .logo i{background:none;border:2px solid var(--acc);color:var(--acc);font-weight:700}
+.l-paper .call{border:1.5px solid var(--ink);color:var(--ink)}
+.l-paper .hero-text{border:1.5px solid var(--ink);outline:1.5px solid var(--ink);outline-offset:5px;padding:26px 18px;margin:6px;background:var(--surface)}
+.l-paper .kicker{text-align:center}
+.l-paper .h1{text-align:center;font-weight:700}
+.l-paper .lead{text-align:center;margin:0 auto;color:var(--ink)}
+.l-paper .btns{justify-content:center}
+.l-paper .btn{border:1.5px solid var(--ink);text-transform:uppercase;letter-spacing:.12em;font-size:13px}
+.l-paper .hero-meta{justify-content:center}
+.l-paper .hero-media,.l-paper .hero-art{border:1.5px solid var(--ink);padding:8px;background:var(--surface)}
+.l-paper .hero-media img{filter:sepia(.18)}
+.l-paper .hero-media figcaption{left:18px;bottom:18px}
+.l-paper .hero-art .a1,.l-paper .hero-art .a2{border:2px dashed var(--acc);background:none;opacity:.5}
+.l-paper .sh{text-align:center;border-bottom:3px double var(--ink);padding-bottom:16px}
+.l-paper .sh .sub{margin:10px auto 0}
+.l-paper .sn{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;border:2px solid var(--acc);color:var(--acc);font:700 18px var(--fh);transform:rotate(-8deg);margin-bottom:8px}
+.l-paper .eyebrow{color:var(--ink)}
+.l-paper .svc{gap:0;border:1.5px solid var(--ink)}
+.l-paper .svc li{border:0;border-bottom:1px solid var(--ink);border-radius:0}
+.l-paper .svc li:last-child{border-bottom:0}
+.l-paper .si{background:none;border:1.5px solid var(--acc)}
+.l-paper .st{font:600 18px var(--fh),serif}
+.l-paper .pgroup,.l-paper .c-card,.l-paper .rev{border:1.5px solid var(--ink)}
+.l-paper .pgroup h3{text-align:center;font-weight:700;border-bottom:1px solid var(--ink);padding-bottom:8px}
+.l-paper .plist li{border-bottom:0}
+.l-paper .plist i{border-bottom:2px dotted var(--ink);transform:translateY(-4px);opacity:.5}
+.l-paper .rev{font:italic 500 18px/1.5 var(--fh),serif}
+.l-paper .map,.l-paper .gallery figure{border:1.5px solid var(--ink)}
+.l-paper .gallery img{filter:sepia(.15)}
+.l-paper .perk{border-color:var(--ink);color:var(--ink)}
+@media (min-width:760px){.l-paper .svc li:nth-child(odd){border-right:1px solid var(--ink)}.l-paper .svc li:nth-last-child(-n+2):nth-child(odd),.l-paper .svc li:last-child{border-bottom:0}}
+@media (min-width:1000px){.l-paper .hero-text{padding:44px 40px}}

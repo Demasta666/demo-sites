@@ -1,0 +1,30 @@
+/* blush — мягкий и игривый: пятна, круглые формы, пилюли */
+.l-blush{--r:28px}
+.l-blush .h1,.l-blush h2{font-weight:700;letter-spacing:-.02em}
+.l-blush .demo-bar{background:var(--acc);color:var(--on);border-radius:0 0 18px 18px}
+.l-blush .top{background:color-mix(in srgb,var(--bg) 90%,transparent);border:0}
+.l-blush .logo{font-weight:700}
+.l-blush .hero:before,.l-blush .hero:after{content:"";position:absolute;z-index:-1;border-radius:46% 54% 60% 40%/50% 40% 60% 50%;background:var(--acc);opacity:.14}
+.l-blush .hero:before{width:380px;height:340px;right:-120px;top:-60px}
+.l-blush .hero:after{width:220px;height:200px;left:-90px;bottom:10px;opacity:.1}
+.l-blush .hero-text{display:flex;flex-direction:column}
+.l-blush .kicker{align-self:flex-start;background:var(--surface);padding:7px 14px;border-radius:999px;letter-spacing:.06em;text-transform:none;font-size:14px;box-shadow:0 6px 20px color-mix(in srgb,var(--acc) 18%,transparent)}
+.l-blush .btn{font-weight:800}
+.l-blush .btn-acc{box-shadow:0 12px 28px color-mix(in srgb,var(--acc) 40%,transparent)}
+.l-blush .btn-ghost{background:var(--surface);border-color:transparent}
+.l-blush .hero-media,.l-blush .hero-art{border-radius:44% 56% 48% 52%/40% 42% 58% 60%;box-shadow:0 30px 60px color-mix(in srgb,var(--acc) 22%,transparent);aspect-ratio:1}
+.l-blush .hero-media img{aspect-ratio:1}
+.l-blush .eyebrow{display:inline-block;background:color-mix(in srgb,var(--acc) 16%,transparent);padding:5px 12px;border-radius:999px;letter-spacing:.08em}
+.l-blush .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+.l-blush .svc li{flex-direction:column;align-items:flex-start;gap:12px;border:0;box-shadow:0 10px 30px color-mix(in srgb,var(--acc) 10%,transparent)}
+.l-blush .si{width:52px;height:52px;background:var(--acc);color:var(--on)}
+.l-blush .st{font-size:15.5px}
+.l-blush .sx{display:none}
+.l-blush .s-prices{background:var(--surface);border-radius:40px 40px 0 0}
+.l-blush .s-reviews{background:var(--surface)}
+.l-blush .pgroup{background:var(--bg);border:0}
+.l-blush .plist li{border-bottom:2px dotted var(--line)}
+.l-blush .plist b{background:color-mix(in srgb,var(--acc) 14%,transparent);padding:2px 10px;border-radius:999px}
+.l-blush .rev{background:var(--bg);border:0;border-radius:28px 28px 28px 6px}
+.l-blush .c-card{border:0;box-shadow:0 10px 30px color-mix(in srgb,var(--acc) 10%,transparent)}
+@media (min-width:760px){.l-blush .svc{grid-template-columns:repeat(3,minmax(0,1fr))}}

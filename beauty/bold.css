@@ -1,0 +1,42 @@
+/* bold — смелый: плотные цветные плитки, толстые обводки, тени-сдвиги */
+.l-bold{--r:18px;--rb:14px}
+.l-bold .demo-bar{color:var(--acc);font-weight:700}
+.l-bold .top{border-bottom:2.5px solid var(--ink);background:var(--bg)}
+.l-bold .logo{font-weight:800;text-transform:uppercase;font-size:17px}
+.l-bold .logo i{border-radius:10px;border:2.5px solid var(--ink);background:var(--acc);color:var(--on)}
+.l-bold .call{border:2.5px solid var(--ink);border-radius:12px;color:var(--on);background:var(--acc)}
+.l-bold h1,.l-bold h2{font-weight:800;text-transform:uppercase;letter-spacing:-.02em;line-height:1}
+.l-bold .h1{font-size:clamp(36px,11vw,104px)}
+.l-bold .h1.long{font-size:clamp(28px,8.2vw,80px)}
+.l-bold .h1.xlong{font-size:clamp(23px,6.6vw,62px)}
+.l-bold h2{font-size:clamp(26px,7.4vw,56px)}
+.l-bold .hero-text{display:flex;flex-direction:column}
+.l-bold .kicker{align-self:flex-start;background:var(--ink);color:var(--bg);padding:6px 12px;border-radius:8px;letter-spacing:.08em}
+.l-bold .lead{color:var(--ink)}
+.l-bold .btn{border:2.5px solid var(--ink);font-weight:700;box-shadow:4px 4px 0 var(--ink)}
+.l-bold .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.l-bold .btn-ghost{background:var(--surface)}
+.l-bold .btn-ghost:hover{color:var(--ink)}
+.l-bold .hero-media,.l-bold .hero-art{border:2.5px solid var(--ink);box-shadow:8px 8px 0 var(--ink);margin-right:8px}
+.l-bold .hero-art{background:var(--acc);color:var(--on)}
+.l-bold .hero-art .a1,.l-bold .hero-art .a2{background:var(--surface);opacity:.5}
+.l-bold .eyebrow{color:var(--ink);font-weight:800}
+.l-bold .sn{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--acc);color:var(--on);border:2.5px solid var(--ink);font:800 16px var(--fh);margin-bottom:12px}
+.l-bold .svc{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.l-bold .svc li{flex-direction:column;align-items:flex-start;border:2.5px solid var(--ink)}
+.l-bold .svc li:nth-child(3n+1){background:var(--acc);color:var(--on)}
+.l-bold .svc li:nth-child(3n+1) .si{background:var(--surface);color:var(--ink)}
+.l-bold .si{border:2.5px solid var(--ink);border-radius:12px;background:var(--acc);color:var(--on)}
+.l-bold .st{font:700 15px/1.25 var(--fh)}
+.l-bold .sx{display:none}
+.l-bold .pgroup,.l-bold .c-card,.l-bold .rev{border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--ink);margin-right:6px}
+.l-bold .pgroup h3{font-weight:800;text-transform:uppercase;font-size:17px}
+.l-bold .plist li{border-bottom:2px solid color-mix(in srgb,var(--ink) 15%,transparent)}
+.l-bold .plist b{background:var(--acc);color:var(--on);padding:1px 8px;border-radius:6px}
+.l-bold .rev p:before{color:var(--ink)}
+.l-bold .score b{color:var(--ink);font-weight:800}
+.l-bold .c-book{background:var(--acc)}
+.l-bold .perk{border:2px solid var(--ink);color:var(--ink)}
+.l-bold .map,.l-bold .gallery figure{border:2.5px solid var(--ink)}
+@media (min-width:760px){.l-bold .svc{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:480px){.l-bold .svc{grid-template-columns:minmax(0,1fr)}.l-bold .svc li{flex-direction:row;align-items:center}}

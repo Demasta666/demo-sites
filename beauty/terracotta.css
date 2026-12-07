@@ -1,0 +1,34 @@
+/* terracotta — тёплый: цветной первый экран, арки, круги */
+.l-terracotta{--r:20px}
+.l-terracotta .demo-bar{background:var(--ink);color:var(--bg)}
+.l-terracotta .top{background:var(--acc);border-color:transparent;color:var(--on)}
+.l-terracotta .logo i{border-radius:50% 50% 4px 4px;background:var(--on);color:var(--acc)}
+.l-terracotta .call{color:var(--on);border-color:color-mix(in srgb,var(--on) 40%,transparent)}
+.l-terracotta .nav a,.l-terracotta .call b{color:var(--on)}
+.l-terracotta .hero{background:var(--acc);color:var(--on)}
+.l-terracotta .hero .kicker,.l-terracotta .hero .lead,.l-terracotta .hero-meta,.l-terracotta .m-star{color:color-mix(in srgb,var(--on) 88%,transparent)}
+.l-terracotta .hero:before{content:"";position:absolute;z-index:-1;width:520px;height:520px;border-radius:50%;border:1.5px solid color-mix(in srgb,var(--on) 30%,transparent);right:-200px;top:-140px}
+.l-terracotta .hero:after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:-1px;height:40px;background:var(--bg);border-radius:40px 40px 0 0}
+.l-terracotta .btn-acc{background:var(--on);color:var(--acc)}
+.l-terracotta .btn-ghost{border-color:color-mix(in srgb,var(--on) 50%,transparent);color:var(--on)}
+.l-terracotta .btn-ghost:hover{border-color:var(--on);color:var(--on)}
+.l-terracotta .hero-media,.l-terracotta .hero-art{border-radius:999px 999px 20px 20px;aspect-ratio:3/4;border:6px solid color-mix(in srgb,var(--on) 20%,transparent)}
+.l-terracotta .hero-media img{aspect-ratio:3/4;height:100%}
+.l-terracotta .hero-art{background:color-mix(in srgb,var(--on) 12%,transparent);color:var(--on)}
+.l-terracotta .hero-art .a1,.l-terracotta .hero-art .a2{background:var(--on)}
+.l-terracotta .sn{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--acc);color:var(--on);font:400 20px var(--fh);margin-bottom:12px}
+.l-terracotta .eyebrow{display:none}
+.l-terracotta .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+.l-terracotta .svc li{border:0;border-radius:999px 999px 20px 20px;flex-direction:column;text-align:center;padding:28px 12px 22px}
+.l-terracotta .si{width:58px;height:58px;background:var(--acc);color:var(--on)}
+.l-terracotta .sx{display:none}
+.l-terracotta .st{font-size:15px}
+.l-terracotta .s-prices{background:var(--surface)}
+.l-terracotta .pgroup{background:var(--bg);border:0}
+.l-terracotta .pgroup h3{color:var(--acc)}
+.l-terracotta .plist b{color:var(--acc)}
+.l-terracotta .rev{border:0;border-left:4px solid var(--acc);border-radius:4px 20px 20px 4px}
+.l-terracotta .c-card{border:0}
+.l-terracotta .about-photo{border-radius:999px 999px 20px 20px}
+@media (min-width:760px){.l-terracotta .svc{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1000px){.l-terracotta .hero-in{grid-template-columns:1.2fr .8fr}}

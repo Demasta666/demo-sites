@@ -1,0 +1,30 @@
+/* split — рукописное название + чистый гротеск; на компьютере левая колонка закреплена */
+.l-split{--r:14px}
+.l-split .demo-bar{background:var(--acc);color:var(--on)}
+.l-split .logo{font:400 30px/1 "Marck Script",cursive}
+.l-split .logo i{display:none}
+.l-split h2{font-weight:700;letter-spacing:-.02em;font-size:clamp(28px,7.4vw,46px)}
+.l-split .h1{font:400 clamp(50px,14.5vw,120px)/1.05 "Marck Script",cursive;color:var(--acc);letter-spacing:0}
+.l-split .h1.long{font-size:clamp(40px,11.5vw,96px)}
+.l-split .h1.xlong{font-size:clamp(32px,9.2vw,76px)}
+.l-split .kicker{color:var(--ink);font-weight:700;letter-spacing:.16em}
+.l-split .btn{border-radius:var(--r)}
+.l-split .hero-art{background:color-mix(in srgb,var(--acc) 10%,var(--surface))}
+.l-split .eyebrow{font:400 26px/1 "Marck Script",cursive;text-transform:none;letter-spacing:0}
+.l-split .svc li{border:0;border-left:3px solid var(--acc);border-radius:4px var(--r) var(--r) 4px}
+.l-split .si{background:none}
+.l-split .pgroup,.l-split .rev,.l-split .c-card{border:0;box-shadow:0 1px 0 var(--line),0 10px 30px rgba(0,0,0,.05)}
+.l-split .pgroup h3{font:400 28px "Marck Script",cursive;color:var(--acc)}
+.l-split .rev p:before{font-family:"Marck Script",cursive}
+@media (min-width:1000px){
+  .l-split .hero{position:fixed;top:0;bottom:0;left:0;width:42%;padding:120px 0 40px;display:flex;align-items:center;background:var(--surface);border-right:1px solid var(--line);overflow:auto;z-index:1}
+  .l-split .hero-in{grid-template-columns:1fr;padding:0 44px}
+  .l-split .hero-media,.l-split .hero-art{max-height:34vh;aspect-ratio:auto}
+  .l-split .hero-media img{height:34vh;aspect-ratio:auto}
+  .l-split main>.sec,.l-split .foot{margin-left:42%}
+  .l-split main>.sec .wrap,.l-split .foot .wrap{max-width:820px}
+  .l-split .top{z-index:40}
+  .l-split .demo-bar{position:relative;z-index:50}
+  .l-split .svc{grid-template-columns:1fr}
+  .l-split .c-grid{grid-template-columns:1fr 1fr}
+}

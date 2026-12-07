@@ -1,0 +1,35 @@
+/* magazine — журнальная вёрстка: огромный заголовок, номера разделов, линейки */
+.l-magazine{--r:0px;--rb:0px}
+.l-magazine .demo-bar{background:var(--acc);color:var(--on)}
+.l-magazine .top{border-bottom:2px solid var(--ink)}
+.l-magazine .logo{text-transform:uppercase;letter-spacing:.06em;font-size:18px}
+.l-magazine .logo i{display:none}
+.l-magazine .hero{padding-top:20px;border-bottom:2px solid var(--ink)}
+.l-magazine .kicker{color:var(--ink);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;font-size:12px;letter-spacing:.22em}
+.l-magazine .h1{font-size:clamp(54px,17vw,170px);line-height:.92;letter-spacing:-.03em;margin:22px 0}
+.l-magazine .h1.long{font-size:clamp(40px,12vw,128px)}
+.l-magazine .h1.xlong{font-size:clamp(32px,9.6vw,96px)}
+.l-magazine .lead{color:var(--ink);font-size:18px;column-gap:28px}
+.l-magazine .lead:first-letter{float:left;font:400 58px/.8 var(--fh),serif;margin:6px 8px 0 0;color:var(--acc)}
+.l-magazine .btn{border:2px solid var(--ink);text-transform:uppercase;letter-spacing:.1em;font-size:13px}
+.l-magazine .btn-acc{border-color:var(--acc)}
+.l-magazine .hero-media,.l-magazine .hero-art{border:2px solid var(--ink)}
+.l-magazine .hero-art{background:var(--acc);color:var(--on)}
+.l-magazine .hero-art .a1,.l-magazine .hero-art .a2{background:var(--on);opacity:.12}
+.l-magazine .sec{border-bottom:1px solid var(--line)}
+.l-magazine .sh{display:grid;grid-template-columns:auto 1fr;gap:0 14px;border-top:2px solid var(--ink);padding-top:14px}
+.l-magazine .sn{display:block;font:400 46px/1 var(--fh),serif;color:var(--acc)}
+.l-magazine .eyebrow{color:var(--ink);align-self:center;margin:0}
+.l-magazine .sh h2{grid-column:1/-1;margin-top:10px}
+.l-magazine .sh .sub{grid-column:1/-1}
+.l-magazine .svc{gap:0}
+.l-magazine .svc li{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:18px 0}
+.l-magazine .si{display:none}
+.l-magazine .sx{order:-1;font:400 26px var(--fh),serif;color:var(--acc);width:44px}
+.l-magazine .st{font:400 22px/1.25 var(--fh),serif}
+.l-magazine .pgroup,.l-magazine .c-card,.l-magazine .rev{background:none;border:0;border-top:2px solid var(--ink);padding:16px 0 0}
+.l-magazine .pgroup h3{text-transform:uppercase;font:600 13px var(--fb);letter-spacing:.18em}
+.l-magazine .rev{font:400 21px/1.45 var(--fh),serif}
+.l-magazine .rev p:before{display:none}
+.l-magazine .c-book{background:var(--acc);padding:18px;border:0}
+@media (min-width:1000px){.l-magazine .hero-in{grid-template-columns:1.4fr .6fr;align-items:end}.l-magazine .lead{columns:2}.l-magazine .svc{grid-template-columns:1fr 1fr;column-gap:40px}}

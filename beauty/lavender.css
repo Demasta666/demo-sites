@@ -1,0 +1,25 @@
+/* lavender — воздушный: градиенты, стекло, наклонённое фото, всё по центру */
+.l-lavender{--r:24px}
+.l-lavender .demo-bar{background:linear-gradient(90deg,var(--acc),color-mix(in srgb,var(--acc) 55%,#fff));color:var(--on)}
+.l-lavender .top{background:color-mix(in srgb,var(--surface) 65%,transparent)}
+.l-lavender .logo{font-size:24px}
+.l-lavender .logo i{background:linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc) 40%,#fff))}
+.l-lavender .hero{background:radial-gradient(60% 50% at 85% 10%,color-mix(in srgb,var(--acc) 30%,transparent),transparent 70%),radial-gradient(50% 40% at 0% 90%,color-mix(in srgb,var(--acc) 18%,transparent),transparent 70%)}
+.l-lavender .h1{font-weight:400;letter-spacing:.01em}
+.l-lavender .kicker{letter-spacing:.24em;font-weight:500}
+.l-lavender .btn-acc{background:linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc) 60%,#fff))}
+.l-lavender .btn-ghost{background:color-mix(in srgb,var(--surface) 60%,transparent);border-color:color-mix(in srgb,var(--acc) 25%,transparent)}
+.l-lavender .hero-media,.l-lavender .hero-art{border:1px solid color-mix(in srgb,#fff 70%,transparent);box-shadow:0 30px 80px color-mix(in srgb,var(--acc) 25%,transparent);transform:rotate(-2deg);margin:6px}
+.l-lavender .hero-art{background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 22%,var(--surface)),var(--surface))}
+.l-lavender .eyebrow{font-weight:500;letter-spacing:.24em}
+.l-lavender .sh{text-align:center}
+.l-lavender .sh .sub{margin:12px auto 0}
+.l-lavender .svc li,.l-lavender .pgroup,.l-lavender .rev,.l-lavender .c-card{background:color-mix(in srgb,var(--surface) 75%,transparent);border:1px solid color-mix(in srgb,#fff 80%,transparent);box-shadow:0 12px 40px color-mix(in srgb,var(--acc) 12%,transparent)}
+.l-lavender .si{background:linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc) 50%,#fff));color:var(--on)}
+.l-lavender .st{font:400 20px var(--fh),serif}
+.l-lavender .s-prices,.l-lavender .s-reviews{background:radial-gradient(60% 60% at 50% 0%,color-mix(in srgb,var(--acc) 14%,transparent),transparent 70%)}
+.l-lavender .pgroup h3{text-align:center;font-size:24px}
+.l-lavender .rev{text-align:center}
+.l-lavender .rev p:before{margin:0 auto 4px}
+.l-lavender .score{justify-content:center}
+.l-lavender .c-book{background:linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc) 55%,#fff))}
