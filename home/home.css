@@ -262,3 +262,20 @@ svg{width:20px;height:20px;flex:none}
 .frows b{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
 .frows span{font-size:15px;color:var(--muted)}
 @media (min-width:900px){.amen{grid-template-columns:repeat(4,minmax(0,1fr))}.frows li{grid-template-columns:160px minmax(0,1fr);gap:16px;align-items:baseline}}
+
+/* тема otdyh — глэмпинги, базы отдыха: лес и песок */
+.t-otdyh{--bg:#f3f0e8;--surface:#fbfaf5;--ink:#1f2a22;--muted:#66705f;--line:#dde0d2;--dark:#16261c;--dark2:#1f3527;--acc:#2f6b45;--acc2:#d9a441;--on:#fff}
+.t-otdyh h1,.t-otdyh .sh h2,.t-otdyh .pb h3,.t-otdyh .score b,.t-otdyh .logo span,.t-otdyh .stats b{font-family:"Fraunces",Georgia,serif;letter-spacing:-.01em}
+.t-otdyh h1{font-weight:700}
+.t-otdyh .si{background:#e3ecdf;color:var(--acc)}
+.t-otdyh .kicker,.t-otdyh .s-measure .eyebrow{color:var(--acc2)}
+.t-otdyh .eyebrow{color:var(--acc)}
+.t-otdyh .logo i{background:var(--acc);color:#fff}
+.t-otdyh .top-call svg{color:var(--acc2)}
+.t-otdyh .btn-acc{box-shadow:0 10px 26px -10px rgba(47,107,69,.55)}
+.t-otdyh .btn-acc:hover{background:#265a39}
+.t-otdyh .rev::before{background:var(--acc2)}
+.t-otdyh .chips svg{color:var(--acc2)}
+.t-otdyh .hero-bg::after{background:linear-gradient(180deg,rgba(22,38,28,.2) 0%,rgba(22,38,28,.5) 45%,rgba(22,38,28,.95) 100%)}
+@media (min-width:900px){.t-otdyh .top-call{background:var(--acc)}}
+.frows li,.frows span{overflow-wrap:anywhere;min-width:0}
