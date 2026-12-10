@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Егор — сайты для бизнеса</title>
+<meta name="description" content="Делаю сайты для бизнеса: лендинги, сайты-визитки, редизайн и промо-сайты с 3D.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+  // ===== КОНТАКТЫ: впиши свои данные сюда =====
+  const CONTACTS = {
+    telegram: "",   // ник без @, например: "egor_sites"
+    whatsapp: "",   // номер только цифрами, например: "79001234567"
+    max: ""         // полная ссылка на профиль в MAX
+  };
+</script>
+<style>
+:root{
+  --bg:#0d0e10; --bg-2:#15171a; --card:#1a1c20; --line:#2a2d33;
+  --text:#f2efe9; --muted:#a3a19c; --accent:#ff6b2c; --accent-ink:#1a0d06;
+  --radius:20px; --wrap:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:Unbounded,sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.01em}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(13,14,16,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:Unbounded;font-weight:700;font-size:17px}
+.logo span{color:var(--accent)}
+.nav-links{display:none;gap:28px;font-weight:500;color:var(--muted)}
+.nav-links a:hover{color:var(--text)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 22px;border-radius:14px;font-weight:700;font-size:16px;transition:transform .15s,background .15s,border-color .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-main{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{border:1px solid var(--line);background:var(--bg-2)}
+.btn-ghost:hover{border-color:#4a4e56}
+.btn-sm{height:42px;padding:0 16px;font-size:15px;border-radius:12px}
+
+/* hero */
+.hero{padding:56px 0 40px;position:relative}
+.hero::before{content:"";position:absolute;inset:-200px 0 auto;height:600px;background:radial-gradient(600px 320px at 75% 30%,rgba(255,107,44,.16),transparent 70%);pointer-events:none}
+.hero h1{font-size:clamp(34px,8.4vw,76px);margin:18px 0 20px;max-width:14ch}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stats{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:48px}
+.stat{background:var(--bg-2);padding:22px 22px}
+.stat b{display:block;font-family:Unbounded;font-size:30px;line-height:1.1}
+.stat span{color:var(--muted);font-size:15px}
+
+/* sections */
+section{padding:56px 0}
+.sec-head{margin-bottom:28px}
+.sec-head h2{font-size:clamp(28px,5vw,44px);margin-top:10px}
+.sec-head p{color:var(--muted);margin-top:12px;max-width:620px}
+
+/* featured */
+.feat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:grid}
+.feat-media{position:relative;aspect-ratio:16/10;background:#06091d;overflow:hidden}
+.feat-media > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1s}
+.feat-media.light > img{object-position:left top}
+.feat-media > img.b{opacity:0}
+.feat-media.alt > img.b{opacity:1}
+.feat-body .note{align-self:flex-start}
+.feat + .feat{margin-top:20px}
+.feat-media.light{background:#1d1530}
+.feat-media .phone{right:16px;bottom:16px;width:22%;z-index:2}
+.note.green{background:rgba(120,200,80,.1);color:#b6e59a;border-color:rgba(120,200,80,.3)}
+.feat-body{padding:24px}
+.feat-body h3{font-size:clamp(22px,3.4vw,30px);margin:12px 0}
+.feat-body p{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--bg-2);border:1px solid var(--line);color:#d6d3cd}
+.note{display:inline-block;font-size:12.5px;font-weight:500;padding:5px 11px;border-radius:999px;background:rgba(255,107,44,.1);color:#ffb28f;border:1px solid rgba(255,107,44,.25)}
+
+/* grid of sites */
+.grid{display:grid;gap:20px;margin-top:20px}
+.work{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.work:hover{border-color:#43464e;transform:translateY(-3px)}
+.shots{position:relative;padding:20px 20px 0;background:linear-gradient(180deg,#22252b,#17191d)}
+.browser{border-radius:12px 12px 0 0;overflow:hidden;border:1px solid #33363d;border-bottom:0;background:#0b0b0c}
+.browser .bar{height:22px;display:flex;align-items:center;gap:5px;padding:0 10px;background:#24272d}
+.browser .bar i{width:7px;height:7px;border-radius:50%;background:#4a4e56}
+.browser img{aspect-ratio:1440/820;object-fit:cover;object-position:top;width:100%}
+.phone{position:absolute;right:14px;bottom:-14px;width:24%;min-width:78px;border-radius:16px;border:3px solid #33363d;overflow:hidden;background:#000;box-shadow:0 16px 40px rgba(0,0,0,.55)}
+.phone img{aspect-ratio:390/760;object-fit:cover;object-position:top;width:100%}
+.work-body{padding:30px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.work-body .kind{font-size:13px;color:var(--muted);font-weight:500}
+.work-body h3{font-size:21px}
+.work-body p{color:var(--muted);font-size:15px}
+.work-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:12px;flex-wrap:wrap}
+.open{font-weight:700;color:var(--accent);display:inline-flex;gap:6px;align-items:center}
+.open:hover{text-decoration:underline}
+
+/* services */
+.cards{display:grid;gap:16px}
+.svc{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.svc .ic{width:44px;height:44px;border-radius:12px;background:rgba(255,107,44,.12);color:var(--accent);display:grid;place-items:center;margin-bottom:16px}
+.svc .ic svg{width:22px;height:22px}
+.svc h3{font-size:18px;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:15px}
+
+/* steps */
+.steps{display:grid;gap:16px;counter-reset:s}
+.step{position:relative;padding:22px 22px 22px 72px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-2)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:20px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:700 15px/34px Unbounded;text-align:center}
+.step h3{font-size:17px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15px}
+
+/* contact */
+.contact{background:var(--accent);color:var(--accent-ink);border-radius:28px;padding:36px 22px;text-align:center}
+.contact h2{font-size:clamp(28px,6vw,52px)}
+.contact p{margin:14px auto 26px;max-width:520px;font-size:17px;opacity:.85}
+.contact .btns{display:flex;flex-direction:column;gap:10px;max-width:360px;margin:0 auto}
+.contact .btn{background:var(--accent-ink);color:#fff}
+.contact .btn:hover{background:#000}
+.btn.is-empty{opacity:.45}
+footer{padding:32px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-direction:column;gap:6px}
+
+@media (min-width:640px){
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .cards{grid-template-columns:1fr 1fr}
+  .contact .btns{flex-direction:row;max-width:none;justify-content:center}
+}
+@media (min-width:900px){
+  .wrap{padding:0 32px}
+  .nav-links{display:flex}
+  .hero{padding:96px 0 56px}
+  section{padding:80px 0}
+  .feat{grid-template-columns:1.55fr 1fr}
+  .feat-media{aspect-ratio:auto;min-height:420px}
+  .feat-body{padding:36px;display:flex;flex-direction:column;justify-content:center}
+  .grid{grid-template-columns:1fr 1fr;gap:24px}
+  .cards{grid-template-columns:repeat(4,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .step{padding:72px 22px 24px}
+  .step::before{top:22px}
+  .contact{padding:64px 40px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.8.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.4 13.2 1.7 11.7c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.2.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-max" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 19V5l8 9 8-9v14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Егор<span>.</span>сайты</a>
+    <nav class="nav-links">
+      <a href="#works">Работы</a>
+      <a href="#services">Что делаю</a>
+      <a href="#process">Как работаю</a>
+    </nav>
+    <a class="btn btn-main btn-sm" href="#contact">Написать</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Веб-разработка</div>
+      <h1>Сайты для бизнеса: от визитки <em>до&nbsp;3D&#8209;промо</em></h1>
+      <p class="lead">Делаю лендинги и сайты для местного бизнеса. Сначала под телефон, потом под компьютер: на телефоне клиенты чаще всего и ищут, куда позвонить.</p>
+      <div class="hero-actions">
+        <a class="btn btn-main" data-contact="telegram" href="#contact"><svg><use href="#i-tg"/></svg>Telegram</a>
+        <a class="btn btn-ghost" data-contact="whatsapp" href="#contact"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+        <a class="btn btn-ghost" data-contact="max" href="#contact"><svg><use href="#i-max"/></svg>MAX</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>300+</b><span>демо-сайтов для местного бизнеса</span></div>
+        <div class="stat"><b>4 ниши</b><span>автосервисы, ремонт, бани, рестораны и банкетные залы</span></div>
+        <div class="stat"><b>3D</b><span>модели и анимация прямо на сайте</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Работы</div>
+        <h2>Что уже сделал</h2>
+        <p>Сайт для реального производителя, промо-сайт с 3D и сайты для разных ниш. Сайты из сетки открываются: можно полистать с телефона.</p>
+      </div>
+
+      <article class="feat">
+        <div class="feat-media light">
+          <img src="img/ztrud_d.webp" alt="Сайт «Защита Труда»: главная с 3D-шпателями" loading="lazy">
+          <img class="b" src="img/ztrud_cat.webp" alt="Сайт «Защита Труда»: каталог продукции" loading="lazy">
+          <div class="phone"><img src="img/ztrud_m.webp" alt="Сайт «Защита Труда» на телефоне" loading="lazy"></div>
+        </div>
+        <div class="feat-body">
+          <span class="note green">Реальный проект</span>
+          <h3>Новый сайт для производителя инструмента</h3>
+          <p>ООО «Защита Труда»: шпатели, лотки, системы выравнивания плитки. Старый сайт переделан с нуля, адреса страниц сохранены. 40 страниц: каталог из 30 товаров, оптовикам, контакты. Форма заявки, «Заказать звонок», галерея товара, мобильное меню, 3D-шпатели на первом экране.</p>
+          <div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">Three.js</span><span class="tag">Python-сборщик</span><span class="tag">PHP-форма</span></div>
+        </div>
+      </article>
+
+      <article class="feat">
+        <div class="feat-media" id="rb">
+          <img src="img/redbull_d.webp" alt="Промо-сайт энергетика: синяя 3D-банка, вкус Original" loading="lazy">
+          <img class="b" src="img/redbull_d2.webp" alt="Тот же сайт после смены вкуса: красная банка и красная сцена" loading="lazy">
+        </div>
+        <div class="feat-body">
+          <span class="note">Фан-концепт · не связан с Red Bull GmbH</span>
+          <h3>Промо-сайт энергетика с&nbsp;3D&#8209;банкой</h3>
+          <p>Банка — 3D-модель, сделанная в Blender. Восемь вкусов: при смене вкуса меняется вся сцена — этикетка, цвет фона, свечение, частицы и акценты интерфейса.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Three.js</span><span class="tag">GSAP</span><span class="tag">Blender</span></div>
+        </div>
+      </article>
+
+      <div class="grid">
+        <a class="work" href="https://demasta666.github.io/demo-sites/taygapar-moscow/" target="_blank" rel="noopener">
+          <div class="shots">
+            <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/taygapar-moscow_d.webp" alt="Сайт банного клуба ТайгаПар, компьютер" loading="lazy"></div>
+            <div class="phone"><img src="img/taygapar-moscow_m.webp" alt="Сайт ТайгаПар на телефоне" loading="lazy"></div>
+          </div>
+          <div class="work-body">
+            <div class="kind">Банный клуб · Москва</div>
+            <h3>ТайгаПар</h3>
+            <p>Тёмная тёплая тема под дерево. Услуги, удобства, цены, отзывы и кнопки брони по телефону и в Telegram.</p>
+            <div class="work-foot"><span class="note">Демо-концепт</span><span class="open">Открыть сайт <svg width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+          </div>
+        </a>
+
+        <a class="work" href="https://demasta666.github.io/demo-sites/shtakenshneyder-spb/" target="_blank" rel="noopener">
+          <div class="shots">
+            <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/shtakenshneyder-spb_d.webp" alt="Сайт ресторана Штакеншнейдер, компьютер" loading="lazy"></div>
+            <div class="phone"><img src="img/shtakenshneyder-spb_m.webp" alt="Сайт Штакеншнейдер на телефоне" loading="lazy"></div>
+          </div>
+          <div class="work-body">
+            <div class="kind">Ресторан и банкеты · Санкт-Петербург</div>
+            <h3>Штакеншнейдер</h3>
+            <p>Бордо и золото под исторический интерьер. Услуги, ресторан, отзывы и заявка на банкет в одно касание.</p>
+            <div class="work-foot"><span class="note">Демо-концепт</span><span class="open">Открыть сайт <svg width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+          </div>
+        </a>
+
+        <a class="work" href="https://demasta666.github.io/demo-sites/atlon-fm-moscow/" target="_blank" rel="noopener">
+          <div class="shots">
+            <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/atlon-fm-moscow_d.webp" alt="Сайт ремонтной компании Атлон ФМ, компьютер" loading="lazy"></div>
+            <div class="phone"><img src="img/atlon-fm-moscow_m.webp" alt="Сайт Атлон ФМ на телефоне" loading="lazy"></div>
+          </div>
+          <div class="work-body">
+            <div class="kind">Ремонт квартир · Москва</div>
+            <h3>Атлон ФМ</h3>
+            <p>Услуги, готовые объекты с ценами, запись на замер, отзывы. Главная кнопка ведёт на вызов замерщика.</p>
+            <div class="work-foot"><span class="note">Демо-концепт</span><span class="open">Открыть сайт <svg width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+          </div>
+        </a>
+
+        <a class="work" href="https://demasta666.github.io/demo-sites/detyun-avto/" target="_blank" rel="noopener">
+          <div class="shots">
+            <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/detyun-avto_d.webp" alt="Сайт автосервиса Дэтюн-авто, компьютер" loading="lazy"></div>
+            <div class="phone"><img src="img/detyun-avto_m.webp" alt="Сайт Дэтюн-авто на телефоне" loading="lazy"></div>
+          </div>
+          <div class="work-body">
+            <div class="kind">Автосервис · Минск</div>
+            <h3>Дэтюн-авто</h3>
+            <p>Рейтинг и часы работы сразу на первом экране, услуги, цены, отзывы, кнопки «Позвонить» и «Маршрут».</p>
+            <div class="work-foot"><span class="note">Демо-концепт</span><span class="open">Открыть сайт <svg width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Что делаю</div>
+        <h2>С чем могу помочь</h2>
+      </div>
+      <div class="cards">
+        <div class="svc">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div>
+          <h3>Сайт-визитка</h3>
+          <p>Для автосервиса, салона, бани, кафе: услуги, цены, отзывы, адрес и кнопка звонка.</p>
+        </div>
+        <div class="svc">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v6H4zM4 14h7v6H4zM15 14h5v6h-5z"/></svg></div>
+          <h3>Лендинг</h3>
+          <p>Одна страница под товар, услугу или акцию с понятной заявкой.</p>
+        </div>
+        <div class="svc">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg></div>
+          <h3>Редизайн</h3>
+          <p>Обновлю старый сайт: новый вид, удобная мобильная версия, адреса страниц остаются прежними.</p>
+        </div>
+        <div class="svc">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg></div>
+          <h3>Промо с 3D</h3>
+          <p>Сайт, который запоминают: 3D-модель товара, анимация при прокрутке.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Как работаю</div>
+        <h2>Четыре шага</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Обсуждаем</h3><p>Пишете в мессенджер: что за бизнес, что должно быть на сайте.</p></div>
+        <div class="step"><h3>Показываю вариант</h3><p>Собираю первую версию и присылаю ссылку, чтобы посмотреть с телефона.</p></div>
+        <div class="step"><h3>Правки</h3><p>Меняем тексты, фото и цвета, пока не понравится.</p></div>
+        <div class="step"><h3>Запуск</h3><p>Помогаю с доменом и хостингом, сайт выходит в сеть.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2>Нужен сайт?</h2>
+        <p>Напишите, где вам удобно. Расскажите про бизнес, а я предложу, как может выглядеть сайт.</p>
+        <div class="btns">
+          <a class="btn" data-contact="telegram" href="#contact"><svg><use href="#i-tg"/></svg>Telegram</a>
+          <a class="btn" data-contact="whatsapp" href="#contact"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+          <a class="btn" data-contact="max" href="#contact"><svg><use href="#i-max"/></svg>MAX</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Егор · сайты для бизнеса</div>
+    <div>Работы с пометкой «демо-концепт» сделаны по открытым данным компаний и не являются их официальными сайтами. Red Bull — товарный знак Red Bull GmbH, концепт сделан некоммерчески.</div>
+  </div>
+</footer>
+
+<script>
+  // контакты из CONTACTS -> ссылки
+  const links = {
+    telegram: CONTACTS.telegram && "https://t.me/" + CONTACTS.telegram.replace(/^@/, ""),
+    whatsapp: CONTACTS.whatsapp && "https://wa.me/" + CONTACTS.whatsapp.replace(/\D/g, ""),
+    max: CONTACTS.max
+  };
+  document.querySelectorAll("[data-contact]").forEach(a => {
+    const url = links[a.dataset.contact];
+    if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
+    else { a.classList.add("is-empty"); a.title = "Контакт ещё не заполнен"; }
+  });
+  // смена вкуса на картинке Red Bull
+  const feats = document.querySelectorAll(".feat-media");
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => feats.forEach(m => m.classList.toggle("alt")), 3200);
+</script>
+</body>
+</html>
