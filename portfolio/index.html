@@ -69,9 +69,15 @@ section{padding:56px 0}
 /* featured */
 .feat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:grid}
 .feat-media{position:relative;aspect-ratio:16/10;background:#06091d;overflow:hidden}
-.feat-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1s}
-.feat-media img.b{opacity:0}
-.feat-media.alt img.b{opacity:1}
+.feat-media > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1s}
+.feat-media.light > img{object-position:left top}
+.feat-media > img.b{opacity:0}
+.feat-media.alt > img.b{opacity:1}
+.feat-body .note{align-self:flex-start}
+.feat + .feat{margin-top:20px}
+.feat-media.light{background:#1d1530}
+.feat-media .phone{right:16px;bottom:16px;width:22%;z-index:2}
+.note.green{background:rgba(120,200,80,.1);color:#b6e59a;border-color:rgba(120,200,80,.3)}
 .feat-body{padding:24px}
 .feat-body h3{font-size:clamp(22px,3.4vw,30px);margin:12px 0}
 .feat-body p{color:var(--muted)}
@@ -192,8 +198,22 @@ footer .wrap{display:flex;flex-direction:column;gap:6px}
       <div class="sec-head">
         <div class="eyebrow">Работы</div>
         <h2>Что уже сделал</h2>
-        <p>Промо-сайт с 3D и сайты для разных ниш. Сайты из сетки открываются: можно полистать с телефона.</p>
+        <p>Сайт для реального производителя, промо-сайт с 3D и сайты для разных ниш. Сайты из сетки открываются: можно полистать с телефона.</p>
       </div>
+
+      <article class="feat">
+        <div class="feat-media light">
+          <img src="img/ztrud_d.webp" alt="Сайт «Защита Труда»: главная с 3D-шпателями" loading="lazy">
+          <img class="b" src="img/ztrud_cat.webp" alt="Сайт «Защита Труда»: каталог продукции" loading="lazy">
+          <div class="phone"><img src="img/ztrud_m.webp" alt="Сайт «Защита Труда» на телефоне" loading="lazy"></div>
+        </div>
+        <div class="feat-body">
+          <span class="note green">Реальный проект</span>
+          <h3>Новый сайт для производителя инструмента</h3>
+          <p>ООО «Защита Труда»: шпатели, лотки, системы выравнивания плитки. Старый сайт переделан с нуля, адреса страниц сохранены. 40 страниц: каталог из 30 товаров, оптовикам, контакты. Форма заявки, «Заказать звонок», галерея товара, мобильное меню, 3D-шпатели на первом экране.</p>
+          <div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">Three.js</span><span class="tag">Python-сборщик</span><span class="tag">PHP-форма</span></div>
+        </div>
+      </article>
 
       <article class="feat">
         <div class="feat-media" id="rb">
@@ -345,8 +365,8 @@ footer .wrap{display:flex;flex-direction:column;gap:6px}
     else { a.classList.add("is-empty"); a.title = "Контакт ещё не заполнен"; }
   });
   // смена вкуса на картинке Red Bull
-  const rb = document.getElementById("rb");
-  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => rb.classList.toggle("alt"), 3200);
+  const feats = document.querySelectorAll(".feat-media");
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => feats.forEach(m => m.classList.toggle("alt")), 3200);
 </script>
 </body>
 </html>
